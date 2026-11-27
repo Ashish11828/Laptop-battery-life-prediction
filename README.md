@@ -1,2 +1,24 @@
-# Laptop-battery-life-prediction
-Fred is a very predictable man. Every time he charges his laptop, he watches TV shows until the battery dies — no interruptions, no exceptions. Based on his meticulous charging logs, this project uses simple linear regression to predict how long Fred can watch TV based on how long he charged his laptop.
+# Laptop Battery Life Prediction
+
+## Overview
+
+Notebook exercise estimating laptop runtime from charging duration using a simple regression model.
+
+## Notebook location
+
+The notebook JSON is stored in the unusually named file `Python file `. After downloading or cloning, make a local copy with an `.ipynb` extension and open it in Jupyter or another compatible notebook editor. The original file is preserved.
+
+Review the notebook imports and input data before execution; dependencies and runtime assumptions are defined by its cells.
+
+## Reproducibility
+
+This cleanup does not rerun the notebook or validate its saved outputs. Record dependency versions and input data when extending the exercise.
+
+## Committed files
+
+- `LICENSE`
+- `Python file `
+
+## License
+
+MIT. See [LICENSE](LICENSE).
